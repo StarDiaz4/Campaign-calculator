@@ -38,6 +38,12 @@ export default function Navigation() {
             >
               🎲 Dice Roller
             </Link>
+            <Link 
+              href="/characters" 
+              className="hover:text-blue-400 transition"
+            >
+              ⚔️ Characters
+            </Link>
           </div>
         </div>
       </div>
