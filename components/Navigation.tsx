@@ -27,6 +27,12 @@ export default function Navigation() {
           {/* Navigation Links */}
           <div className="flex gap-6">
             <Link 
+              href="/dashboard" 
+              className="hover:text-blue-400 transition font-semibold"
+            >
+              🏠 Dashboard
+            </Link>
+            <Link 
               href="/" 
               className="hover:text-blue-400 transition"
             >
